@@ -8,3 +8,4 @@
 * Magnet hold through the wood works well.
 * The ball jitters on the unfinished surface, have yet to try finishing and smoothing
 * Minor deformation over a 36" diameter. Needs to be secured around the edges in about 16 locations to remove most of the deformation
+* 12mm ball demo: [YouTube](https://www.youtube.com/watch?v=Kc15XnCRzfQ)

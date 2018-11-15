@@ -2,7 +2,7 @@
 
 * Seems to work well - no deformation
 
-## 5mm Plywood underalayment
+## 5mm Plywood Underlayment
 
 * Link: [Home Depot](https://www.homedepot.com/p/Underlayment-Common-7-32-in-x-4-ft-x-8-ft-Actual-0-196-in-x-48-in-x-96-in-431178/203183010)
 * Magnet hold through the wood works well.

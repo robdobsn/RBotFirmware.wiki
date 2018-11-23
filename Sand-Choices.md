@@ -23,3 +23,11 @@ This wax is a mix of what looks like fine silicon beads and darker colored silic
 Prototyping with this wax and a 16mm steel ball
 * [YouTube](https://www.youtube.com/watch?v=TI4m6F44Kbg)
 
+## Baking Soda
+
+This is by far the quietest option for "sand" It is also the most uneven. Because it is powder-like, the baking soda does not self level to create a uniform pattern. It may be possible to level the baking soda before drawing any patterns, but that may be tedious
+
+![](https://i.imgur.com/mFLqg5u.jpg)
+
+Prototyping with baking soda and a 16mm ball
+* [YouTube](https://www.youtube.com/watch?v=ll0f-DyV_h8)
